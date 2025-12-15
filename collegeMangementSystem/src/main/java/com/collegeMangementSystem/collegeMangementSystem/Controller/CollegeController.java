@@ -67,7 +67,7 @@ public class CollegeController {
 //    public String deleteCollege(@PathVariable Long id){
 //        return collegeService.deletecollege(id);
 //    }
-
+// i am depali
 
 }
 
